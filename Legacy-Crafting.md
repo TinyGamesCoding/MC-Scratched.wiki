@@ -1,0 +1,1 @@
+This will hold all the info about the Legacy Crafting project!
